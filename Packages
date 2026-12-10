@@ -1,39 +1,39 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.16
+Version: 9.9.17
 Architecture: iphoneos-arm64
-Description: DeviceKit card gate + objc hooks
+Description: DeviceKit full build
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157884
-SHA256: 507d807296a15a2a45cfdafcce3abab843b0187174cda0413ba46c00956d4b13
+Size: 2157986
+SHA256: 4b83c3f7efcce0bbb4daec4fd9d812acf869d9dbf45251d2517a8501275fc38c
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.16
+Version: 9.9.17
 Architecture: iphoneos-arm64e
-Description: DeviceKit card gate + objc hooks
+Description: DeviceKit full build
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157884
-SHA256: 507d807296a15a2a45cfdafcce3abab843b0187174cda0413ba46c00956d4b13
+Size: 2157986
+SHA256: 4b83c3f7efcce0bbb4daec4fd9d812acf869d9dbf45251d2517a8501275fc38c
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.16
+Version: 9.9.17
 Architecture: iphoneos-arm
-Description: DeviceKit card gate + objc hooks
+Description: DeviceKit full build
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157884
-SHA256: 507d807296a15a2a45cfdafcce3abab843b0187174cda0413ba46c00956d4b13
+Size: 2157986
+SHA256: 4b83c3f7efcce0bbb4daec4fd9d812acf869d9dbf45251d2517a8501275fc38c
 
