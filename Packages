@@ -1,39 +1,39 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.37
+Version: 9.9.38
 Architecture: iphoneos-arm64
-Description: DeviceKit rollback stable
+Description: DeviceKit classmethod hook
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157788
-SHA256: da2698aed9df586893736103dfe6a336d5e406f821178eae7d8f6e259063d519
+Size: 2158374
+SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.37
+Version: 9.9.38
 Architecture: iphoneos-arm64e
-Description: DeviceKit rollback stable
+Description: DeviceKit classmethod hook
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157788
-SHA256: da2698aed9df586893736103dfe6a336d5e406f821178eae7d8f6e259063d519
+Size: 2158374
+SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.37
+Version: 9.9.38
 Architecture: iphoneos-arm
-Description: DeviceKit rollback stable
+Description: DeviceKit classmethod hook
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157788
-SHA256: da2698aed9df586893736103dfe6a336d5e406f821178eae7d8f6e259063d519
+Size: 2158374
+SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
