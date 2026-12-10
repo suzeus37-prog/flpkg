@@ -1,0 +1,39 @@
+Package: com.doubao.fakeloc.latest
+Name: DeviceKit
+Version: 9.9.31
+Architecture: iphoneos-arm64
+Description: DeviceKit action probe2
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 12.0), mobilesubstrate
+Filename: debs/DeviceKit_all.deb
+Size: 2158148
+SHA256: 2c80cf71678464255bf94b9d54a299165fa036b9f9ab98dacc73741d1de9194d
+
+Package: com.doubao.fakeloc.latest
+Name: DeviceKit
+Version: 9.9.31
+Architecture: iphoneos-arm64e
+Description: DeviceKit action probe2
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 12.0), mobilesubstrate
+Filename: debs/DeviceKit_all.deb
+Size: 2158148
+SHA256: 2c80cf71678464255bf94b9d54a299165fa036b9f9ab98dacc73741d1de9194d
+
+Package: com.doubao.fakeloc.latest
+Name: DeviceKit
+Version: 9.9.31
+Architecture: iphoneos-arm
+Description: DeviceKit action probe2
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 12.0), mobilesubstrate
+Filename: debs/DeviceKit_all.deb
+Size: 2158148
+SHA256: 2c80cf71678464255bf94b9d54a299165fa036b9f9ab98dacc73741d1de9194d
+
