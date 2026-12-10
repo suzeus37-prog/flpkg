@@ -1,13 +1,13 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.9
+Version: 9.9.10
 Architecture: all
-Description: DeviceKit kamin gate build
+Description: DeviceKit card gate
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2157606
-SHA256: 75f919b20ec7f44ac117c3594b09cf0441a1fcafbd0c8b8e3934c2b1ee879b23
+Size: 2157036
+SHA256: 097353284556208161d4ccae18353e8dc42139daa3abb7c29f492d0b50112c84
 
