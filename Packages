@@ -1,19 +1,19 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.19
+Version: 9.9.21
 Architecture: iphoneos-arm64
-Description: DeviceKit diag
+Description: DeviceKit full
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158554
-SHA256: f8b378c43d26386086e597d8a4696a5654854021b7ddd58523e8e4b0362f1066
+Size: 2153428
+SHA256: 2a33e34988b5df5331ab27a17d41e56b6de7a74209e4151f8f2d5d9c4744b8fd
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm64
 Description: restart fakelocd only
 Maintainer: you
@@ -25,20 +25,20 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.19
+Version: 9.9.21
 Architecture: iphoneos-arm64e
-Description: DeviceKit diag
+Description: DeviceKit full
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158554
-SHA256: f8b378c43d26386086e597d8a4696a5654854021b7ddd58523e8e4b0362f1066
+Size: 2153428
+SHA256: 2a33e34988b5df5331ab27a17d41e56b6de7a74209e4151f8f2d5d9c4744b8fd
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm64e
 Description: restart fakelocd only
 Maintainer: you
@@ -50,20 +50,20 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.19
+Version: 9.9.21
 Architecture: iphoneos-arm
-Description: DeviceKit diag
+Description: DeviceKit full
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158554
-SHA256: f8b378c43d26386086e597d8a4696a5654854021b7ddd58523e8e4b0362f1066
+Size: 2153428
+SHA256: 2a33e34988b5df5331ab27a17d41e56b6de7a74209e4151f8f2d5d9c4744b8fd
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm
 Description: restart fakelocd only
 Maintainer: you
