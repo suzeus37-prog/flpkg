@@ -1,21 +1,21 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.22
+Version: 9.9.23
 Architecture: iphoneos-arm64
-Description: DeviceKit full + logview
+Description: DeviceKit onekey unlocked
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2154338
-SHA256: 48c67494ea1bba44547d0d52da830661a1027d740993fdbfe79b18423f691565
+Size: 2154368
+SHA256: 3bf25b3be9139a61c2cb737942f5d5065d4d93a21378a6f1f9da67ced6079688
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
 Version: 1.2
 Architecture: iphoneos-arm64
-Description: restart fakelocd only
+Description: restart fakelocd
 Maintainer: you
 Author: you
 Section: Tweaks
@@ -25,22 +25,22 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.22
+Version: 9.9.23
 Architecture: iphoneos-arm64e
-Description: DeviceKit full + logview
+Description: DeviceKit onekey unlocked
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2154338
-SHA256: 48c67494ea1bba44547d0d52da830661a1027d740993fdbfe79b18423f691565
+Size: 2154368
+SHA256: 3bf25b3be9139a61c2cb737942f5d5065d4d93a21378a6f1f9da67ced6079688
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
 Version: 1.2
 Architecture: iphoneos-arm64e
-Description: restart fakelocd only
+Description: restart fakelocd
 Maintainer: you
 Author: you
 Section: Tweaks
@@ -50,22 +50,22 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.22
+Version: 9.9.23
 Architecture: iphoneos-arm
-Description: DeviceKit full + logview
+Description: DeviceKit onekey unlocked
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2154338
-SHA256: 48c67494ea1bba44547d0d52da830661a1027d740993fdbfe79b18423f691565
+Size: 2154368
+SHA256: 3bf25b3be9139a61c2cb737942f5d5065d4d93a21378a6f1f9da67ced6079688
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
 Version: 1.2
 Architecture: iphoneos-arm
-Description: restart fakelocd only
+Description: restart fakelocd
 Maintainer: you
 Author: you
 Section: Tweaks
