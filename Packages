@@ -1,39 +1,39 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.34
+Version: 9.9.35
 Architecture: iphoneos-arm64
-Description: DeviceKit IPC capture
+Description: DeviceKit ipc capture v2
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2159404
-SHA256: 002778eeb785a1a7b676ceda5edbb45c49208dbcb2195500e1b1a6a61c688b4e
+Size: 2159684
+SHA256: db44b5f9b39ba8d89475b8cfe5c55a2945c70418074b15af419e18c4f994d5e1
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.34
+Version: 9.9.35
 Architecture: iphoneos-arm64e
-Description: DeviceKit IPC capture
+Description: DeviceKit ipc capture v2
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2159404
-SHA256: 002778eeb785a1a7b676ceda5edbb45c49208dbcb2195500e1b1a6a61c688b4e
+Size: 2159684
+SHA256: db44b5f9b39ba8d89475b8cfe5c55a2945c70418074b15af419e18c4f994d5e1
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.34
+Version: 9.9.35
 Architecture: iphoneos-arm
-Description: DeviceKit IPC capture
+Description: DeviceKit ipc capture v2
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2159404
-SHA256: 002778eeb785a1a7b676ceda5edbb45c49208dbcb2195500e1b1a6a61c688b4e
+Size: 2159684
+SHA256: db44b5f9b39ba8d89475b8cfe5c55a2945c70418074b15af419e18c4f994d5e1
 
