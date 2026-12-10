@@ -1,26 +1,13 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
 Version: 9.9.9
-Architecture: iphoneos-arm64e
-Description: DeviceKit 卡密门禁版
+Architecture: all
+Description: DeviceKit kamin gate build
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
-Filename: debs/DeviceKit_arm64e.deb
+Filename: debs/DeviceKit_all.deb
 Size: 2157606
 SHA256: 75f919b20ec7f44ac117c3594b09cf0441a1fcafbd0c8b8e3934c2b1ee879b23
-
-Package: com.doubao.fakeloc.latest
-Name: DeviceKit
-Version: 9.9.9
-Architecture: iphoneos-arm64
-Description: DeviceKit 卡密门禁版
-Maintainer: you
-Author: you
-Section: Tweaks
-Depends: firmware (>= 12.0), mobilesubstrate
-Filename: debs/DeviceKit_arm64.deb
-Size: 2157608
-SHA256: 88c518b4d6746110e340c8707693fd67e2a9d83cd7accd7a1a83ebe33129f501
 
