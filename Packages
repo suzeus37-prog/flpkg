@@ -11,17 +11,17 @@ Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
-Package: com.devicekit.startdaemon
-Name: DeviceKit StartDaemon
+Package: com.devicekit.restoredaemon
+Name: DeviceKit RestoreDaemon
 Version: 1.0
 Architecture: iphoneos-arm64
-Description: start fakelocd daemon
+Description: restore original fakelocd and start it
 Maintainer: you
 Author: you
 Section: Tweaks
-Filename: debs/DeviceKit_startdaemon.deb
-Size: 942
-SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
+Filename: debs/DeviceKit_restoredaemon.deb
+Size: 237632
+SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
@@ -36,17 +36,17 @@ Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
-Package: com.devicekit.startdaemon
-Name: DeviceKit StartDaemon
+Package: com.devicekit.restoredaemon
+Name: DeviceKit RestoreDaemon
 Version: 1.0
 Architecture: iphoneos-arm64e
-Description: start fakelocd daemon
+Description: restore original fakelocd and start it
 Maintainer: you
 Author: you
 Section: Tweaks
-Filename: debs/DeviceKit_startdaemon.deb
-Size: 942
-SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
+Filename: debs/DeviceKit_restoredaemon.deb
+Size: 237632
+SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
@@ -61,15 +61,15 @@ Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
-Package: com.devicekit.startdaemon
-Name: DeviceKit StartDaemon
+Package: com.devicekit.restoredaemon
+Name: DeviceKit RestoreDaemon
 Version: 1.0
 Architecture: iphoneos-arm
-Description: start fakelocd daemon
+Description: restore original fakelocd and start it
 Maintainer: you
 Author: you
 Section: Tweaks
-Filename: debs/DeviceKit_startdaemon.deb
-Size: 942
-SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
+Filename: debs/DeviceKit_restoredaemon.deb
+Size: 237632
+SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
 
