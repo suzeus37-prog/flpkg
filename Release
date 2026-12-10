@@ -1,15 +1,15 @@
 Origin: DeviceKit
 Label: DeviceKit
 Suite: stable
-Version: 21.0
+Version: 22.0
 Codename: ios
 Components: main
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Description: repo
-Date: Thu, 10 Dec 2026 22:06:34 GMT
+Date: Thu, 10 Dec 2026 22:08:56 GMT
 MD5Sum:
- 4f8f0431340c493e5d9f1dbaf707bfbd 1924 Packages
- 28b81e3f7f87325c043fb016601e3a50 399 Packages.gz
+ 750b56f0da627b72998b26bfcb6b0853 1891 Packages
+ 0a5413b114a1afd60e7dab47414a9cdd 393 Packages.gz
 SHA256:
- 7793ec5c015b341fab2a0154e55c5937e45bcb209dc8fdb5ae8a1d99c2e7aae7 1924 Packages
- 5ee7e4465595b9a83fcf34898063f9d76cd7afb0cec436787b1225bc516d4026 399 Packages.gz
+ 2be1dd373fe1f52ee66a7383d9fbc97d3ff3b52c8fd0c07ce88aeb24656fbaec 1891 Packages
+ 4a1c01cdcafde928ae5923af5189f4de86cf71d26b5cf0707f8b23a4925a270f 393 Packages.gz
