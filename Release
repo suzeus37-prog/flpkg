@@ -1,15 +1,15 @@
 Origin: DeviceKit
 Label: DeviceKit
 Suite: stable
-Version: 7.0
+Version: 8.0
 Codename: ios
 Components: main
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
-Description: probe repo
-Date: Thu, 10 Dec 2026 20:50:40 GMT
+Description: repo
+Date: Thu, 10 Dec 2026 20:57:08 GMT
 MD5Sum:
- b2ad90da89d41348125bceb350ae852b 992 Packages
- 75d6f847924071e2379abf0e1cad2372 287 Packages.gz
+ 748fd1b583db22c2816c12f4c50f2650 995 Packages
+ 752926ae7550796bb4f3d3a40f70533b 289 Packages.gz
 SHA256:
- 6026b95e7bd86131a643eb9973ca77338b9d3a68feeaf72bee3cad0644fe15e2 992 Packages
- 2c609f79192330207ec7266fc6cfd81677e3c020df6110d41d71d6d1cd5c8590 287 Packages.gz
+ 3440e79a7f9bb59cb3b0a3562920e688b0fc4eeb146a40e00831ce3fb36562e8 995 Packages
+ 6d7070e0b8c51ea731e96a9db5df0359d3a154cdb17851ff1812ecf0241e8696 289 Packages.gz
