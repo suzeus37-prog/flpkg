@@ -1,75 +1,39 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.39
+Version: 9.9.40
 Architecture: iphoneos-arm64
-Description: DeviceKit shell test
+Description: DeviceKit safe (original daemon)
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158938
-SHA256: 417b67b2bb6d3acf562c54335094b71b8b5f0ea7c906896585813031754dc823
-
-Package: com.devicekit.restoredaemon
-Name: DeviceKit RestoreDaemon
-Version: 1.0
-Architecture: iphoneos-arm64
-Description: restore fakelocd
-Maintainer: you
-Author: you
-Section: Tweaks
-Filename: debs/DeviceKit_restoredaemon.deb
-Size: 237632
-SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
+Size: 2158910
+SHA256: 88271c1f109a82decb15756c709dab0a5e34dc1b474add6443990a67166f1a69
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.39
+Version: 9.9.40
 Architecture: iphoneos-arm64e
-Description: DeviceKit shell test
+Description: DeviceKit safe (original daemon)
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158938
-SHA256: 417b67b2bb6d3acf562c54335094b71b8b5f0ea7c906896585813031754dc823
-
-Package: com.devicekit.restoredaemon
-Name: DeviceKit RestoreDaemon
-Version: 1.0
-Architecture: iphoneos-arm64e
-Description: restore fakelocd
-Maintainer: you
-Author: you
-Section: Tweaks
-Filename: debs/DeviceKit_restoredaemon.deb
-Size: 237632
-SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
+Size: 2158910
+SHA256: 88271c1f109a82decb15756c709dab0a5e34dc1b474add6443990a67166f1a69
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.39
+Version: 9.9.40
 Architecture: iphoneos-arm
-Description: DeviceKit shell test
+Description: DeviceKit safe (original daemon)
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2158938
-SHA256: 417b67b2bb6d3acf562c54335094b71b8b5f0ea7c906896585813031754dc823
-
-Package: com.devicekit.restoredaemon
-Name: DeviceKit RestoreDaemon
-Version: 1.0
-Architecture: iphoneos-arm
-Description: restore fakelocd
-Maintainer: you
-Author: you
-Section: Tweaks
-Filename: debs/DeviceKit_restoredaemon.deb
-Size: 237632
-SHA256: 57698577f123ae7638d40b170fd6f03cf1688e2cc8bc35502a7ac055d2952beb
+Size: 2158910
+SHA256: 88271c1f109a82decb15756c709dab0a5e34dc1b474add6443990a67166f1a69
 
