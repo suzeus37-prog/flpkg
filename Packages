@@ -1,15 +1,15 @@
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.26
+Version: 9.9.27
 Architecture: iphoneos-arm64
-Description: DeviceKit onlineVerified fixed
+Description: DeviceKit logfilter
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2155204
-SHA256: 7f78e5c1e45ea66b0c3444a40a5452f4641b951a0390ef9e8e6e161552c3a993
+Size: 2155654
+SHA256: c782a67593ab56a493328e6e62ed6f87b3414533e2d483c6b7e8ccda6f0da325
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
@@ -25,16 +25,16 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.26
+Version: 9.9.27
 Architecture: iphoneos-arm64e
-Description: DeviceKit onlineVerified fixed
+Description: DeviceKit logfilter
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2155204
-SHA256: 7f78e5c1e45ea66b0c3444a40a5452f4641b951a0390ef9e8e6e161552c3a993
+Size: 2155654
+SHA256: c782a67593ab56a493328e6e62ed6f87b3414533e2d483c6b7e8ccda6f0da325
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
@@ -50,16 +50,16 @@ SHA256: e948d7ec7f153e7da60fd7ee1bfb5a4cc2dfcf6770687a0b4c24ec6eed21d4d3
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
-Version: 9.9.26
+Version: 9.9.27
 Architecture: iphoneos-arm
-Description: DeviceKit onlineVerified fixed
+Description: DeviceKit logfilter
 Maintainer: you
 Author: you
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
-Size: 2155204
-SHA256: 7f78e5c1e45ea66b0c3444a40a5452f4641b951a0390ef9e8e6e161552c3a993
+Size: 2155654
+SHA256: c782a67593ab56a493328e6e62ed6f87b3414533e2d483c6b7e8ccda6f0da325
 
 Package: com.devicekit.restart
 Name: DeviceKit Restart
