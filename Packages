@@ -2,7 +2,7 @@ Package: com.doubao.fakeloc.latest
 Name: DeviceKit
 Version: 9.9.38
 Architecture: iphoneos-arm64
-Description: DeviceKit classmethod hook
+Description: DeviceKit
 Maintainer: you
 Author: you
 Section: Tweaks
@@ -10,12 +10,24 @@ Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
+
+Package: com.devicekit.startdaemon
+Name: DeviceKit StartDaemon
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: start fakelocd daemon
+Maintainer: you
+Author: you
+Section: Tweaks
+Filename: debs/DeviceKit_startdaemon.deb
+Size: 942
+SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
 
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
 Version: 9.9.38
 Architecture: iphoneos-arm64e
-Description: DeviceKit classmethod hook
+Description: DeviceKit
 Maintainer: you
 Author: you
 Section: Tweaks
@@ -24,11 +36,23 @@ Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
 
+Package: com.devicekit.startdaemon
+Name: DeviceKit StartDaemon
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: start fakelocd daemon
+Maintainer: you
+Author: you
+Section: Tweaks
+Filename: debs/DeviceKit_startdaemon.deb
+Size: 942
+SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
+
 Package: com.doubao.fakeloc.latest
 Name: DeviceKit
 Version: 9.9.38
 Architecture: iphoneos-arm
-Description: DeviceKit classmethod hook
+Description: DeviceKit
 Maintainer: you
 Author: you
 Section: Tweaks
@@ -36,4 +60,16 @@ Depends: firmware (>= 12.0), mobilesubstrate
 Filename: debs/DeviceKit_all.deb
 Size: 2158374
 SHA256: d30417af7c8bf3d3a4d974d41cca76a94db9c43462f90ae6af0f5e27be0f032e
+
+Package: com.devicekit.startdaemon
+Name: DeviceKit StartDaemon
+Version: 1.0
+Architecture: iphoneos-arm
+Description: start fakelocd daemon
+Maintainer: you
+Author: you
+Section: Tweaks
+Filename: debs/DeviceKit_startdaemon.deb
+Size: 942
+SHA256: 6774150b1710649a85e7384c9cf6d20c65349741c93a88e4103046b4fbdfc1e1
 
