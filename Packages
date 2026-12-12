@@ -1,21 +1,6 @@
 Package: com.doubao.fakeloc.soul
 Name: 宙斯改机
 Version: 2.1.3.2
-Architecture: iphoneos-arm64
-Description: 宙斯改机 - 卡密授权 + 一键新机
-Maintainer: zeus
-Author: zeus
-Section: Tweaks
-Depends: firmware (>= 12.0), mobilesubstrate
-Replaces: com.doubao.fakeloc.latest (<< 2.1.3.2)
-Provides: com.doubao.fakeloc.latest
-Filename: debs/Zeus_2132.deb
-Size: 772690
-SHA256: 5d74faa8a2e81c0f5bdffac5e13c27fc12e45941055576b0e19852ce98e1120c
-
-Package: com.doubao.fakeloc.soul
-Name: 宙斯改机
-Version: 2.1.3.2
 Architecture: iphoneos-arm64e
 Description: 宙斯改机 - 卡密授权 + 一键新机
 Maintainer: zeus
@@ -24,22 +9,7 @@ Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
 Replaces: com.doubao.fakeloc.latest (<< 2.1.3.2)
 Provides: com.doubao.fakeloc.latest
-Filename: debs/Zeus_2132.deb
-Size: 772690
-SHA256: 5d74faa8a2e81c0f5bdffac5e13c27fc12e45941055576b0e19852ce98e1120c
-
-Package: com.doubao.fakeloc.soul
-Name: 宙斯改机
-Version: 2.1.3.2
-Architecture: iphoneos-arm
-Description: 宙斯改机 - 卡密授权 + 一键新机
-Maintainer: zeus
-Author: zeus
-Section: Tweaks
-Depends: firmware (>= 12.0), mobilesubstrate
-Replaces: com.doubao.fakeloc.latest (<< 2.1.3.2)
-Provides: com.doubao.fakeloc.latest
-Filename: debs/Zeus_2132.deb
-Size: 772690
-SHA256: 5d74faa8a2e81c0f5bdffac5e13c27fc12e45941055576b0e19852ce98e1120c
+Filename: debs/Zeus_2132e.deb
+Size: 772772
+SHA256: 83973dda713bac0623e3def4c5de62eee8800caaaf73645959036d76e2f876c9
 
