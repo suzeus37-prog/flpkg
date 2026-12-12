@@ -1,15 +1,15 @@
 Origin: Zeus
 Label: Zeus
 Suite: stable
-Version: 43.0
+Version: 44.0
 Codename: ios
 Components: main
 Architectures: iphoneos-arm64e
 Description: Zeus repo
-Date: Sat, 12 Dec 2026 19:06:16 GMT
+Date: Sat, 12 Dec 2026 19:11:12 GMT
 MD5Sum:
- 66eff50453dd5aa034a5340ddd326a7b 447 Packages
- 1631b742e3cbc1af184a23e31d0136c8 354 Packages.gz
+ 400d7be78561311daf44a69ba548872a 332 Packages
+ d10b76b218501fa7b97e41e043c42e6c 285 Packages.gz
 SHA256:
- 9135d129d065459ac2deb7d4f88fda78ec0609d2fe364986b354a3839502f7a4 447 Packages
- 4fbdb6ba3a44c49152b2193faff1f41c4b1c768d390cc683014ca44fa615938d 354 Packages.gz
+ 3b969dd1dcfe723b94d200104d27d72026a5b68799127738214b08848db22953 332 Packages
+ 22eb2a0ff1291dd2f79588583a7f4b0965f20b572820026c0a3fc15f41832d30 285 Packages.gz
