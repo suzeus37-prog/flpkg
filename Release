@@ -1,15 +1,15 @@
-Origin: DeviceKit
-Label: DeviceKit
+Origin: Zeus
+Label: Zeus
 Suite: stable
-Version: 39.0
+Version: 40.0
 Codename: ios
 Components: main
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
-Description: repo
-Date: Fri, 11 Dec 2026 00:00:48 GMT
+Description: Zeus repo
+Date: Sat, 12 Dec 2026 18:26:27 GMT
 MD5Sum:
- 234c76e720a3d798cefded4e0f1268ce 1058 Packages
- 3f77dbd5d29b50362ab1b1a7f961e078 299 Packages.gz
+ 3dfa770db8e2d7fadf9cb568cfaf4351 1082 Packages
+ 67071572d210f822b1823e90b79229a3 341 Packages.gz
 SHA256:
- 51b89e353350c58b67077af812758c3b21efed23180491109b36c691c73ebd56 1058 Packages
- 6f89e8b368fb4bcaa6444880ed874ebce1d74a63147462a684c5cdcaf4d2a9f6 299 Packages.gz
+ 7820110c62494d51527de3c832baf9d0553bc0ea7547d982233dbfb819b2bf17 1082 Packages
+ a2caff98d2ba60648b5e910a2c5cf2c3be0b4d53f7dc8ee8e3630ce61b6f51b1 341 Packages.gz
