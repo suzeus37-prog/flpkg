@@ -1,15 +1,13 @@
 Package: com.doubao.fakeloc.soul
 Name: 宙斯改机
-Version: 2.1.3.3
+Version: 2.1.3.4
 Architecture: iphoneos-arm64e
-Description: 宙斯改机 - 卡密授权 + 一键新机
+Description: 宙斯改机
 Maintainer: zeus
 Author: zeus
 Section: Tweaks
 Depends: firmware (>= 12.0), mobilesubstrate
-Replaces: com.doubao.fakeloc.latest (<< 2.1.3.3)
-Provides: com.doubao.fakeloc.latest
-Filename: debs/Zeus_2133.deb
-Size: 767838
-SHA256: 4977002bb5f2fda37774922266d8d6be02a585dfa4340fe42ba34bb123c763d2
+Filename: debs/Zeus_2134.deb
+Size: 754556
+SHA256: 6fd69500c624e9780c34707bacf67bee30c04ec018d22180df2f127ab98bdedd
 
